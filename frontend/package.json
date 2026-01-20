@@ -10,6 +10,9 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@apollo/client": "^3.11.9",
+    "graphql": "^16.12.0",
+    "graphql-ws": "^5.14.2",
     "next": "16.1.2",
     "react": "^19.2.3",
     "react-dom": "^19.2.3"

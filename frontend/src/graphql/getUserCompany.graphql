@@ -1,0 +1,10 @@
+query GetUserCompany {
+  user {
+    id
+    company_id
+    company {
+      id
+      name
+    }
+  }
+}

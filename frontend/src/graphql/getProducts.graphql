@@ -1,0 +1,12 @@
+query GetProducts {
+  product {
+    id
+    name
+    comment
+    quantity
+    company {
+      id
+      name
+    }
+  }
+}

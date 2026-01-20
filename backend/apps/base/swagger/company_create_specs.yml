@@ -1,0 +1,28 @@
+---
+tags:
+  - Company
+parameters:
+  - in: formData
+    name: name
+    type: string
+    required: true
+    description: Name of the company
+definitions:
+  Company:
+    type: object
+    properties:
+      id:
+        type: string
+        example: "1"
+      name:
+        type: string
+        example: "ACME Corp"
+responses:
+  201:
+    description: Company created successfully
+    schema:
+      $ref: '#/definitions/Company'
+    examples:
+      {"id": "3", "name": "New Company Ltd"}
+  400:
+    description: Invalid input

@@ -1,0 +1,20 @@
+subscription SubscribeProductsByCompany($company_id: Int!) {
+  product(where: { company_id: { _eq: $company_id } }) {
+    id
+    name
+    comment
+    quantity
+    company_id
+    company {
+      id
+      name
+    }
+  }
+}
+
+subscription SubscribeCompany($company_id: Int!) {
+  company(where: { id: { _eq: $company_id } }) {
+    id
+    name
+  }
+}

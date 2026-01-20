@@ -1,0 +1,17 @@
+mutation insertProduct(
+  $name: String!
+  $comment: String!
+  $quantity: Int!
+  $company_id: Int!
+) {
+  insert_product_one(object: {
+    name: $name
+    comment: $comment
+    quantity: $quantity
+    company_id: $company_id
+  }) {
+    id
+    name
+    company_id
+  }
+}

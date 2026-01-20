@@ -1,0 +1,28 @@
+---
+tags:
+  - Company
+parameters:
+  - in: path
+    name: cmp_id
+    type: integer
+    required: true
+    description: ID of the company
+responses:
+  200:
+    description: A single company matching the specified ID
+    schema:
+      $ref: '#/definitions/Company'
+    examples:
+      {"id": "1", "name": "ACME Corp"}
+  404:
+    description: Company not found
+definitions:
+  Company:
+    type: object
+    properties:
+      id:
+        type: string
+        example: "1"
+      name:
+        type: string
+        example: "ACME Corp"

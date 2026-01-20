@@ -105,6 +105,8 @@ sqlalchemy==2.0.12
     #   sqlalchemy-utils
 sqlalchemy-utils==0.41.2
     # via -r requirements.in
+pyjwt==2.9.0
+    # via -r requirements.in
 typing-extensions==4.5.0
     # via
     #   alembic
