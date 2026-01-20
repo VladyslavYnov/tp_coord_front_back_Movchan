@@ -1,4 +1,4 @@
-# Coordination frontend / backend
+# Coordination frontend / backend fait par Movchan Vladyslav
 
 ## Les metadata de hasura sont importées via Hasure settings et pas CLI.
 Le ficher se trouve à la racine du projet et il porte le nom : hasura_metadata_2026_01_20_10_40_57_235.json
