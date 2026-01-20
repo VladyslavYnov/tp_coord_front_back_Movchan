@@ -1,5 +1,9 @@
 # Coordination frontend / backend
 
+## Les metadata de hasura sont importées via Hasure settings et pas CLI.
+Le ficher se trouve à la racine du projet et il porte le nom : hasura_metadata_2026_01_20_10_40_57_235.json
+
+
 ## Contenu du repository
 Ce repository est constitué d'une application fullstack :
 - Base de donnée **Postgresql** accessible sur le port `5440`
